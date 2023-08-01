@@ -1,6 +1,4 @@
 
-## How to Use
-
 To use this Go File Browser API, you need to provide two command-line arguments when starting the server:
 
 ```bash
